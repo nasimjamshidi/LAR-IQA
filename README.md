@@ -110,4 +110,8 @@ We also offer 1-branch pretrained models, which we recommend using for training 
 
 ### License
 
-This project is licensed under the MIT License.
+**Source code.** The MIT License applies only to the LAR-IQA source code in this repository. Third-party code and dependencies are governed by their own licenses.
+
+**Pretrained weights.** The downloadable LAR-IQA weights are outside the scope of the MIT License. Whether a particular use of the pretrained model is permitted depends in part on the applicable terms of the datasets used to train the checkpoint. We do not control those terms or grant rights on behalf of the dataset owners. We therefore cannot grant blanket permission for commercial use of the pretrained weights. Before using them commercially, review the applicable dataset terms and obtain any required permissions.
+
+**Datasets.** Third-party datasets and any included samples remain subject to the applicable terms set by their respective rights holders.
